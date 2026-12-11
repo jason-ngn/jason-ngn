@@ -1,6 +1,6 @@
 # Hi, I'm Quan
 
-Computer Science student at **UC Riverside** (B.S., expected 2028). I build web apps and small developer tools, mostly in TypeScript and Python, with coursework background in machine learning and applied statistics.
+Computer Science student at **UC Riverside** (B.S., expected 2028). I build web apps and small developer tools, mostly in TypeScript, with some Python.
 
 I'm looking for a **Summer 2027 software engineering internship**.
 
@@ -18,8 +18,7 @@ I'm looking for a **Summer 2027 software engineering internship**.
 
 **Languages:** TypeScript, JavaScript, Python, C++  
 **Web:** Next.js, React, Tailwind CSS, Express, FastAPI  
-**Data:** pandas, NumPy  
-**Tools:** Git, GitHub Actions, Docker, Linux, LaTeX
+**Tools:** Git, GitHub Actions
 
 ## Contact
 
